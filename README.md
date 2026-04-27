@@ -12,20 +12,20 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-Fullstack developer with **10+ years of experience** building scalable systems and software architecture.
-Currently focused on **AI engineering** — creating agents, automating workflows, and integrating LLMs into enterprise platforms.
+Fullstack developer with 10+ years of experience building scalable systems and software architecture.
+Currently focused on AI engineering — creating agents, automating workflows, and integrating LLMs into enterprise platforms.
 
-- 🏗️ Building **QAMetrik/QaCodAI** — an AI-powered DevOps platform for SAP quality assurance
-- 🤖 Working with **Claude, Codex, Azure AI Foundry, Groq and Ollama** for code generation, review and documentation
-- ⚙️ Architecting multi-agent systems with **CQRS, MediatR, Hangfire** and async pipelines
-- 🔊 Building audio transcription pipelines with **Azure Speech Services + LLM refinement**
-- 📡 Integrating **SAP/ABAP** ecosystems with modern AI tooling via MCP
+- Building **QAMetrik/QaCodAI** — an AI-powered DevOps platform for SAP quality assurance
+- Working with **Claude, Codex, Azure AI Foundry, Groq and Ollama** for code generation, review and documentation
+- Architecting multi-agent systems with **CQRS, MediatR, Hangfire** and async pipelines
+- Building audio transcription pipelines with **Azure Speech Services + LLM refinement**
+- Integrating **SAP/ABAP** ecosystems with modern AI tooling via MCP
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages & Frameworks**
 
@@ -66,30 +66,30 @@ Currently focused on **AI engineering** — creating agents, automating workflow
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🧠 QaCodAI — AI Platform for SAP/ABAP Development
-> AI-powered platform for ABAP code generation, technical review, and documentation — integrated with SAP ecosystems via MCP.
+### QaCodAI — AI Platform for SAP/ABAP Development
 
-- Multi-provider AI engine (Groq · Azure AI · Ollama) with **Python FastAPI**
-- **13 specialized prompt configurations** for SAP S/4HANA and ECC
+AI-powered platform for ABAP code generation, technical review, and documentation — integrated with SAP ecosystems via MCP.
+
+- Multi-provider AI engine (Groq, Azure AI, Ollama) with Python FastAPI
+- 13 specialized prompt configurations for SAP S/4HANA and ECC
 - Eclipse plugin for in-IDE AI assistance for ABAP developers
 - Dual JWT authentication, Hangfire background jobs, OpenTelemetry observability
-- Stack: `.NET 9` · `Angular 18` · `Python` · `PostgreSQL` · `Azure Container Apps`
+- Stack: .NET 9 · Angular 18 · Python · PostgreSQL · Azure Container Apps
 
----
+### QAMetrik — DevOps SAP Quality Platform
 
-### 📊 QAMetrik — DevOps SAP Quality Platform
-> Enterprise platform for SAP project management, quality assessment, and AI-assisted documentation.
+Enterprise platform for SAP project management, quality assessment, and AI-assisted documentation.
 
-- Multi-tenant architecture with **ABP Framework** + `.NET Core`
+- Multi-tenant architecture with ABP Framework and .NET Core
 - Feature toggle for gradual AI migration with automatic fallback
 - Integrated with QaCodAI for prompts, assessments and BPD generation
-- Stack: `.NET Core 3.1` · `Angular 16` · `PostgreSQL` · `Azure`
+- Stack: .NET Core 3.1 · Angular 16 · PostgreSQL · Azure
 
 ---
 
-## 📈 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=alexandrecampos-dev&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
@@ -98,16 +98,10 @@ Currently focused on **AI engineering** — creating agents, automating workflow
 
 ---
 
-## 🎓 Education & Certifications
+## Education & Certifications
 
-- 🎓 MBA em Gestão de Negócios em Tecnologia — Centro Universitário Milheiro (2024)
-- ☁️ AWS Cloud Practitioner Essentials (2024)
-- 📋 Scrum Fundamentals Certified — SFC (2024)
-- 🤖 Generative AI Overview for Project Managers — PMI (2024)
-- 📐 ISO 21502 Project Manager Foundation (2024)
-
----
-
-<p align="center">
-  <i>"Build systems that think, learn, and scale."</i>
-</p>
+- MBA em Gestao de Negocios em Tecnologia — Centro Universitario Milheiro (2024)
+- AWS Cloud Practitioner Essentials (2024)
+- Scrum Fundamentals Certified — SFC (2024)
+- Generative AI Overview for Project Managers — PMI (2024)
+- ISO 21502 Project Manager Foundation (2024)
