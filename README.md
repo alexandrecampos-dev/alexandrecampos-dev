@@ -1,5 +1,5 @@
 <h1 align="center">Alexandre Campos</h1>
-<h3 align="center">Software Engineer & AI Engineer · Campo Grande, Brazil</h3>
+<h3 align="center">Engenheiro de Software & Engenheiro de IA · Campo Grande, Brasil</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alexandre-campos-3725b18b/" target="_blank">
@@ -12,22 +12,22 @@
 
 ---
 
-## About Me
+## Sobre mim
 
-Fullstack developer with 10+ years of experience building scalable systems and software architecture.
-Currently focused on AI engineering — creating agents, automating workflows, and integrating LLMs into enterprise platforms.
+Desenvolvedor fullstack com mais de 10 anos de experiência em sistemas escaláveis e arquitetura de software. Foco atual em engenharia de IA — criação de agentes, automação de fluxos e integração de LLMs em plataformas enterprise.
 
-- Building **QAMetrik/QaCodAI** — an AI-powered DevOps platform for SAP quality assurance
-- Working with **Claude, Codex, Azure AI Foundry, Groq and Ollama** for code generation, review and documentation
-- Architecting multi-agent systems with **CQRS, MediatR, Hangfire** and async pipelines
-- Building audio transcription pipelines with **Azure Speech Services + LLM refinement**
-- Integrating **SAP/ABAP** ecosystems with modern AI tooling via MCP
+| Área | O que estou construindo |
+|------|------------------------|
+| Plataforma de IA para SAP | QAMetrik/QaCodAI — geração de código ABAP, revisão técnica e documentação via LLM |
+| Servidores MCP em .NET | Expondo domínios de negócio como ferramentas para o Claude |
+| Pipelines RAG | Ingestão, busca vetorial com pgvector e respostas com fontes citadas |
+| Transcrição de áudio | Azure Speech Services + refinamento via LLM com OpenTelemetry |
 
 ---
 
-## Tech Stack
+## Stack
 
-**Languages & Frameworks**
+**Linguagens & Frameworks**
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -36,7 +36,7 @@ Currently focused on AI engineering — creating agents, automating workflows, a
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-**AI & Agents**
+**IA & Agentes**
 
 ![Claude](https://img.shields.io/badge/Claude-CC785C?style=flat-square&logo=anthropic&logoColor=white)
 ![Azure AI](https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
@@ -44,7 +44,7 @@ Currently focused on AI engineering — creating agents, automating workflows, a
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logoColor=white)
 
-**Architecture & Patterns**
+**Arquitetura**
 
 ![DDD](https://img.shields.io/badge/DDD-FF6B35?style=flat-square)
 ![CQRS](https://img.shields.io/badge/CQRS-764BA2?style=flat-square)
@@ -55,10 +55,10 @@ Currently focused on AI engineering — creating agents, automating workflows, a
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI/CD-Azure_Pipelines-2088FF?style=flat-square&logo=azuredevops&logoColor=white)
 
-**Databases & Messaging**
+**Banco de dados & Mensageria**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
@@ -66,30 +66,33 @@ Currently focused on AI engineering — creating agents, automating workflows, a
 
 ---
 
-## Featured Projects
+## Projetos em destaque
 
-### QaCodAI — AI Platform for SAP/ABAP Development
+### [dotnet-rag-documents](https://github.com/alexandrecampos-dev/dotnet-rag-documents)
 
-AI-powered platform for ABAP code generation, technical review, and documentation — integrated with SAP ecosystems via MCP.
+Pipeline RAG completo em .NET 9 — ingestão de documentos, busca vetorial com pgvector e respostas geradas por LLM com fontes citadas. Suporta Azure OpenAI e Ollama via configuração, sem alterar código.
 
-- Multi-provider AI engine (Groq, Azure AI, Ollama) with Python FastAPI
-- 13 specialized prompt configurations for SAP S/4HANA and ECC
-- Eclipse plugin for in-IDE AI assistance for ABAP developers
-- Dual JWT authentication, Hangfire background jobs, OpenTelemetry observability
-- Stack: .NET 9 · Angular 18 · Python · PostgreSQL · Azure Container Apps
-
-### QAMetrik — DevOps SAP Quality Platform
-
-Enterprise platform for SAP project management, quality assessment, and AI-assisted documentation.
-
-- Multi-tenant architecture with ABP Framework and .NET Core
-- Feature toggle for gradual AI migration with automatic fallback
-- Integrated with QaCodAI for prompts, assessments and BPD generation
-- Stack: .NET Core 3.1 · Angular 16 · PostgreSQL · Azure
+`C#` `RAG` `pgvector` `Azure OpenAI` `Ollama` `Clean Architecture` `CQRS`
 
 ---
 
-## GitHub Stats
+### [dotnet-mcp-library](https://github.com/alexandrecampos-dev/dotnet-mcp-library)
+
+Servidor MCP construído em .NET 9 — expõe um domínio de biblioteca como ferramentas tipadas para o Claude interagir diretamente. Referência de como integrar .NET com o Model Context Protocol sem Python ou Node.js.
+
+`C#` `MCP` `Model Context Protocol` `Clean Architecture` `CQRS` `MediatR`
+
+---
+
+### QaCodAI — Plataforma de IA para SAP/ABAP
+
+Plataforma enterprise para geração de código ABAP, revisão técnica e documentação — integrada aos ecossistemas SAP via MCP. Motor de IA multi-provedor (Groq, Azure AI, Ollama) com 13 configurações de prompt para S/4HANA e ECC.
+
+`C#` `.NET 9` `Angular 18` `Python` `PostgreSQL` `Azure Container Apps`
+
+---
+
+## Estatísticas
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=alexandrecampos-dev&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
@@ -98,10 +101,12 @@ Enterprise platform for SAP project management, quality assessment, and AI-assis
 
 ---
 
-## Education & Certifications
+## Formacao e certificacoes
 
-- MBA em Gestao de Negocios em Tecnologia — Centro Universitario Milheiro (2024)
-- AWS Cloud Practitioner Essentials (2024)
-- Scrum Fundamentals Certified — SFC (2024)
-- Generative AI Overview for Project Managers — PMI (2024)
-- ISO 21502 Project Manager Foundation (2024)
+| Certificacao | Ano |
+|-------------|-----|
+| MBA em Gestao de Negocios em Tecnologia — Centro Universitario Milheiro | 2024 |
+| AWS Cloud Practitioner Essentials | 2024 |
+| Scrum Fundamentals Certified — SFC | 2024 |
+| Generative AI Overview for Project Managers — PMI | 2024 |
+| ISO 21502 Project Manager Foundation | 2024 |
